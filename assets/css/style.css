@@ -119,6 +119,11 @@ body {
     overflow-x: hidden;
 }
 
+::selection {
+    background: var(--accent-copper-light);
+    color: var(--bg-dark);
+}
+
 button,
 input,
 textarea,
