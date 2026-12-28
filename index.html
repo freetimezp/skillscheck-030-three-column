@@ -1,18 +1,792 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <title>Project</title>
-</head>
+        <meta
+            name="description"
+            content="Frontier Academy — Test your CSS three-column layout skills."
+        />
 
-<body>
-    start
+        <meta name="theme-color" content="#241b16" />
 
-    <script src="./assets/js/main.js"></script>
-</body>
+        <title>Frontier Academy — Three Column Layout</title>
 
+        <!-- Google Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+        <link
+            href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=DM+Sans:wght@400;500;600;700&family=Rye&display=swap"
+            rel="stylesheet"
+        />
+
+        <!-- Icons -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        />
+
+        <!-- CSS -->
+        <link rel="stylesheet" href="./assets/css/style.css" />
+    </head>
+
+    <body>
+        <!-- =========================================
+            APP BACKGROUND
+        ========================================== -->
+
+        <div class="app-background">
+            <div class="background-texture"></div>
+
+            <div class="background-glow background-glow--one"></div>
+            <div class="background-glow background-glow--two"></div>
+        </div>
+
+        <!-- =========================================
+            APP SHELL
+        ========================================== -->
+
+        <div class="app-shell">
+            <!-- =====================================
+                TOP NAVIGATION
+            ====================================== -->
+
+            <header class="topbar" id="topbar">
+                <div class="topbar__inner">
+                    <!-- BRAND -->
+                    <a
+                        href="#"
+                        class="brand"
+                        aria-label="Frontier Academy home"
+                    >
+                        <span class="brand__icon">
+                            <i class="fa-solid fa-hat-cowboy"></i>
+                        </span>
+
+                        <span class="brand__text">
+                            <span class="brand__name">FRONTIER</span>
+                            <span class="brand__subtitle">ACADEMY</span>
+                        </span>
+                    </a>
+
+                    <!-- CENTER INFO -->
+
+                    <div class="topbar__course">
+                        <span class="topbar__course-label">
+                            THE WEB DESIGN TRAIL
+                        </span>
+
+                        <span class="topbar__course-title">
+                            CSS LAYOUT SERIES
+                        </span>
+                    </div>
+
+                    <!-- RIGHT ACTIONS -->
+
+                    <div class="topbar__actions">
+                        <div class="topbar__status">
+                            <span class="status-dot"></span>
+                            <span>TRAINING MODE</span>
+                        </div>
+
+                        <button
+                            class="icon-button"
+                            id="soundToggle"
+                            type="button"
+                            aria-label="Toggle sound"
+                            title="Toggle sound"
+                        >
+                            <i class="fa-solid fa-volume-high"></i>
+                        </button>
+
+                        <button
+                            class="icon-button"
+                            id="menuToggle"
+                            type="button"
+                            aria-label="Open menu"
+                            aria-expanded="false"
+                            aria-controls="leftSidebar"
+                        >
+                            <i class="fa-solid fa-bars"></i>
+                        </button>
+                    </div>
+                </div>
+            </header>
+
+            <!-- =====================================
+                MAIN CONTENT
+            ====================================== -->
+
+            <main class="main-content">
+                <!-- =================================
+                    MISSION INTRO
+                ================================== -->
+
+                <section class="mission-header">
+                    <div class="mission-header__content">
+                        <div class="mission-eyebrow">
+                            <span class="mission-eyebrow__line"></span>
+
+                            <span>FRONTIER TRAINING PROGRAM</span>
+
+                            <span class="mission-eyebrow__line"></span>
+                        </div>
+
+                        <div class="mission-number">CHAPTER 030</div>
+
+                        <h1 class="mission-title">
+                            THREE-COLUMN
+                            <span>LAYOUT</span>
+                        </h1>
+
+                        <p class="mission-description">
+                            Master equal and unequal columns. Build balanced
+                            layouts, control proportions, and learn to structure
+                            the digital frontier.
+                        </p>
+
+                        <div class="mission-meta">
+                            <div class="mission-meta__item">
+                                <i class="fa-solid fa-scroll"></i>
+
+                                <span>20 QUESTIONS</span>
+                            </div>
+
+                            <span class="mission-meta__separator"></span>
+
+                            <div class="mission-meta__item">
+                                <i class="fa-solid fa-star"></i>
+
+                                <span>20 POINTS</span>
+                            </div>
+
+                            <span class="mission-meta__separator"></span>
+
+                            <div class="mission-meta__item">
+                                <i class="fa-regular fa-clock"></i>
+
+                                <span>YOUR OWN PACE</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- MISSION EMBLEM -->
+
+                    <div class="mission-emblem" aria-hidden="true">
+                        <div class="mission-emblem__outer">
+                            <div class="mission-emblem__inner">
+                                <i class="fa-solid fa-compass"></i>
+
+                                <span>CSS</span>
+                            </div>
+                        </div>
+
+                        <span class="mission-emblem__label">
+                            THE LAYOUT TRAIL
+                        </span>
+                    </div>
+                </section>
+
+                <!-- =================================
+                    MAIN DASHBOARD
+                ================================== -->
+
+                <section class="dashboard">
+                    <!-- =================================
+                        SIDEBAR — MISSION PROGRESS
+                    ================================== -->
+
+                    <aside class="sidebar sidebar--left" id="leftSidebar">
+                        <div class="sidebar__heading">
+                            <span class="sidebar__eyebrow"> FIELD NOTES </span>
+
+                            <h2>MISSION LOG</h2>
+                        </div>
+
+                        <!-- PROGRESS CARD -->
+
+                        <div class="progress-card">
+                            <div class="progress-card__top">
+                                <span>YOUR PROGRESS</span>
+
+                                <i class="fa-solid fa-crosshairs"></i>
+                            </div>
+
+                            <div class="progress-card__score">
+                                <strong id="progressCount">0</strong>
+
+                                <span>/ 20</span>
+                            </div>
+
+                            <div class="progress-track">
+                                <div
+                                    class="progress-track__fill"
+                                    id="progressBar"
+                                    style="width: 0%"
+                                ></div>
+                            </div>
+
+                            <div class="progress-card__footer">
+                                <span id="progressPercentage"
+                                    >0% COMPLETED</span
+                                >
+
+                                <span id="answeredCount">0 ANSWERED</span>
+                            </div>
+                        </div>
+
+                        <!-- QUESTION MAP -->
+
+                        <div class="question-map">
+                            <div class="section-heading">
+                                <h3>TRAIL MAP</h3>
+
+                                <span>01 — 20</span>
+                            </div>
+
+                            <div
+                                class="question-map__grid"
+                                id="questionMap"
+                                aria-label="Question navigation"
+                            >
+                                <!-- Generated by JavaScript -->
+                            </div>
+
+                            <div class="question-map__legend">
+                                <div>
+                                    <span
+                                        class="legend-dot legend-dot--current"
+                                    ></span>
+                                    Current
+                                </div>
+
+                                <div>
+                                    <span
+                                        class="legend-dot legend-dot--answered"
+                                    ></span>
+                                    Answered
+                                </div>
+
+                                <div>
+                                    <span
+                                        class="legend-dot legend-dot--empty"
+                                    ></span>
+                                    Unanswered
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- QUESTION TYPE GUIDE -->
+
+                        <div class="field-guide">
+                            <div class="field-guide__icon">
+                                <i class="fa-solid fa-book-open"></i>
+                            </div>
+
+                            <div>
+                                <h3>FIELD GUIDE</h3>
+
+                                <p>
+                                    Some questions require more than one correct
+                                    answer. Look for the multiple-selection
+                                    marker.
+                                </p>
+                            </div>
+                        </div>
+                    </aside>
+
+                    <!-- =================================
+                        CENTER — QUIZ WORKSPACE
+                    ================================== -->
+
+                    <section class="quiz-workspace" id="quizWorkspace">
+                        <!-- QUIZ TOPBAR -->
+
+                        <div class="quiz-topbar">
+                            <div class="quiz-topbar__chapter">
+                                <span>MISSION</span>
+
+                                <strong>030</strong>
+                            </div>
+
+                            <div class="quiz-topbar__timer">
+                                <i class="fa-regular fa-clock"></i>
+
+                                <span id="timerDisplay">00:00</span>
+                            </div>
+
+                            <button
+                                class="text-button"
+                                id="resetButton"
+                                type="button"
+                            >
+                                <i class="fa-solid fa-rotate-left"></i>
+
+                                RESTART
+                            </button>
+                        </div>
+
+                        <!-- QUIZ CONTENT -->
+
+                        <div class="quiz-content" id="quizContent">
+                            <!-- QUESTION HEADER -->
+
+                            <div class="question-header">
+                                <div class="question-header__top">
+                                    <span class="question-label">
+                                        QUESTION
+                                    </span>
+
+                                    <span
+                                        class="question-number"
+                                        id="questionNumber"
+                                    >
+                                        01 / 20
+                                    </span>
+                                </div>
+
+                                <div class="question-category">
+                                    <span
+                                        class="category-icon"
+                                        id="categoryIcon"
+                                    >
+                                        <i class="fa-solid fa-layer-group"></i>
+                                    </span>
+
+                                    <span id="questionCategory">
+                                        CSS LAYOUT FUNDAMENTALS
+                                    </span>
+                                </div>
+
+                                <h2 class="question-title" id="questionTitle">
+                                    Loading your first challenge...
+                                </h2>
+
+                                <p
+                                    class="question-description"
+                                    id="questionDescription"
+                                >
+                                    Prepare your knowledge before entering the
+                                    next stage.
+                                </p>
+                            </div>
+
+                            <!-- QUESTION CODE / VISUAL -->
+
+                            <div
+                                class="question-visual"
+                                id="questionVisual"
+                                hidden
+                            >
+                                <!-- Optional question illustration
+                                 or code example generated by JS -->
+                            </div>
+
+                            <!-- ANSWER AREA -->
+
+                            <div class="answer-section">
+                                <div class="answer-section__heading">
+                                    <span id="answerInstruction">
+                                        SELECT ONE ANSWER
+                                    </span>
+
+                                    <span class="answer-type" id="answerType">
+                                        SINGLE CHOICE
+                                    </span>
+                                </div>
+
+                                <div
+                                    class="answers-list"
+                                    id="answersList"
+                                    role="group"
+                                    aria-label="Answer options"
+                                >
+                                    <!-- Generated by JavaScript -->
+                                </div>
+                            </div>
+
+                            <!-- FEEDBACK -->
+
+                            <div
+                                class="feedback-panel"
+                                id="feedbackPanel"
+                                role="status"
+                                aria-live="polite"
+                                hidden
+                            >
+                                <div class="feedback-panel__icon">
+                                    <i class="fa-solid fa-circle-check"></i>
+                                </div>
+
+                                <div class="feedback-panel__content">
+                                    <h3 id="feedbackTitle">WELL DONE!</h3>
+
+                                    <p id="feedbackText">
+                                        Your answer has been evaluated.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- QUESTION ACTIONS -->
+
+                            <div class="question-actions">
+                                <button
+                                    class="nav-button nav-button--previous"
+                                    id="previousButton"
+                                    type="button"
+                                    disabled
+                                >
+                                    <i class="fa-solid fa-arrow-left"></i>
+
+                                    PREVIOUS
+                                </button>
+
+                                <button
+                                    class="submit-button"
+                                    id="checkButton"
+                                    type="button"
+                                >
+                                    <span>CHECK ANSWER</span>
+
+                                    <i class="fa-solid fa-check"></i>
+                                </button>
+
+                                <button
+                                    class="nav-button nav-button--next"
+                                    id="nextButton"
+                                    type="button"
+                                >
+                                    NEXT
+
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- QUIZ FOOTER -->
+
+                        <footer class="quiz-footer">
+                            <span>
+                                <i class="fa-solid fa-shield-halved"></i>
+                                YOUR PROGRESS IS SAVED LOCALLY
+                            </span>
+
+                            <span> FRONTIER ACADEMY © 2026 </span>
+                        </footer>
+                    </section>
+
+                    <!-- =================================
+                        RIGHT SIDEBAR — STATS & TIPS
+                    ================================== -->
+
+                    <aside class="sidebar sidebar--right" id="rightSidebar">
+                        <!-- SCORE CARD -->
+
+                        <div class="score-card">
+                            <div class="score-card__header">
+                                <span>FIELD SCORE</span>
+
+                                <i class="fa-solid fa-award"></i>
+                            </div>
+
+                            <div class="score-card__value">
+                                <strong id="currentScore">0</strong>
+
+                                <span>PTS</span>
+                            </div>
+
+                            <div class="score-card__divider"></div>
+
+                            <div class="score-card__stats">
+                                <div>
+                                    <span>CORRECT</span>
+
+                                    <strong id="correctCount">0</strong>
+                                </div>
+
+                                <div>
+                                    <span>INCORRECT</span>
+
+                                    <strong id="incorrectCount">0</strong>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- MISSION OBJECTIVES -->
+
+                        <div class="objectives-card">
+                            <div class="section-heading">
+                                <h3>OBJECTIVES</h3>
+
+                                <i class="fa-solid fa-list-check"></i>
+                            </div>
+
+                            <ul class="objectives-list">
+                                <li>
+                                    <span class="objective-icon">
+                                        <i class="fa-solid fa-check"></i>
+                                    </span>
+
+                                    Understand CSS Grid
+                                </li>
+
+                                <li>
+                                    <span class="objective-icon">
+                                        <i class="fa-solid fa-check"></i>
+                                    </span>
+
+                                    Master column ratios
+                                </li>
+
+                                <li>
+                                    <span class="objective-icon">
+                                        <i class="fa-solid fa-check"></i>
+                                    </span>
+
+                                    Explore Flexbox
+                                </li>
+
+                                <li>
+                                    <span class="objective-icon">
+                                        <i class="fa-solid fa-check"></i>
+                                    </span>
+
+                                    Build responsive layouts
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- WESTERN TIP -->
+
+                        <div class="tip-card">
+                            <div class="tip-card__decoration">
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+
+                            <span class="tip-card__eyebrow"> WISE WORDS </span>
+
+                            <h3>THE FRONTIER TIP</h3>
+
+                            <p id="dailyTip">
+                                A good layout isn't about making every column
+                                equal. It's about giving each column the space
+                                it needs.
+                            </p>
+
+                            <span class="tip-card__signature">
+                                — THE FRONTIER CODEX
+                            </span>
+                        </div>
+
+                        <!-- PERSONAL BEST -->
+
+                        <div class="record-card">
+                            <div class="record-card__icon">
+                                <i class="fa-solid fa-trophy"></i>
+                            </div>
+
+                            <div>
+                                <span>YOUR BEST RECORD</span>
+
+                                <strong id="bestScore">-- / 20</strong>
+                            </div>
+                        </div>
+                    </aside>
+                </section>
+
+                <!-- =================================
+                    RESULTS SCREEN
+                ================================== -->
+
+                <section class="results-screen" id="resultsScreen" hidden>
+                    <div class="results-decoration">
+                        <i class="fa-solid fa-hat-cowboy"></i>
+                    </div>
+
+                    <span class="results-eyebrow">
+                        FRONTIER ACADEMY — MISSION 030
+                    </span>
+
+                    <h2 id="resultsTitle">MISSION COMPLETED</h2>
+
+                    <p id="resultsDescription">
+                        You have reached the end of the trail.
+                    </p>
+
+                    <div class="results-score">
+                        <strong id="finalScore">0</strong>
+
+                        <span>/ 20 POINTS</span>
+                    </div>
+
+                    <div class="results-percentage">
+                        <span id="finalPercentage">0%</span>
+
+                        <span>ACCURACY</span>
+                    </div>
+
+                    <div class="results-stats">
+                        <div>
+                            <span>CORRECT</span>
+
+                            <strong id="finalCorrect">0</strong>
+                        </div>
+
+                        <div>
+                            <span>INCORRECT</span>
+
+                            <strong id="finalIncorrect">0</strong>
+                        </div>
+
+                        <div>
+                            <span>TIME</span>
+
+                            <strong id="finalTime">00:00</strong>
+                        </div>
+                    </div>
+
+                    <div class="results-actions">
+                        <button
+                            class="submit-button"
+                            id="reviewButton"
+                            type="button"
+                        >
+                            <i class="fa-solid fa-magnifying-glass"></i>
+
+                            REVIEW ANSWERS
+                        </button>
+
+                        <button
+                            class="nav-button"
+                            id="retryButton"
+                            type="button"
+                        >
+                            <i class="fa-solid fa-rotate"></i>
+
+                            TRY AGAIN
+                        </button>
+                    </div>
+                </section>
+
+                <!-- =================================
+                    ATTEMPT HISTORY
+                ================================== -->
+
+                <section class="history-section" id="historySection">
+                    <div class="history-section__header">
+                        <div>
+                            <span class="section-eyebrow"> YOUR JOURNEY </span>
+
+                            <h2>MISSION HISTORY</h2>
+                        </div>
+
+                        <span class="history-count" id="historyCount">
+                            0 ATTEMPTS
+                        </span>
+                    </div>
+
+                    <div class="history-table-wrapper">
+                        <table class="history-table">
+                            <thead>
+                                <tr>
+                                    <th>ATTEMPT</th>
+
+                                    <th>DATE</th>
+
+                                    <th>SCORE</th>
+
+                                    <th>ACCURACY</th>
+
+                                    <th>TIME</th>
+
+                                    <th>STATUS</th>
+                                </tr>
+                            </thead>
+
+                            <tbody id="historyList">
+                                <tr class="history-empty">
+                                    <td colspan="6">
+                                        No missions completed yet. Your first
+                                        adventure awaits.
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </section>
+            </main>
+
+            <!-- =====================================
+                FOOTER
+            ====================================== -->
+
+            <footer class="app-footer">
+                <div class="app-footer__brand">
+                    <i class="fa-solid fa-hat-cowboy"></i>
+
+                    FRONTIER ACADEMY
+                </div>
+
+                <p>LEARN THE RULES. MASTER THE FRONTIER.</p>
+
+                <span> SKILLS CHECK 030 · THREE-COLUMN LAYOUT </span>
+            </footer>
+        </div>
+
+        <!-- =========================================
+            MOBILE NAVIGATION OVERLAY
+        ========================================== -->
+
+        <div class="mobile-overlay" id="mobileOverlay" hidden></div>
+
+        <!-- =========================================
+            CONFIRMATION MODAL
+        ========================================== -->
+
+        <div
+            class="modal"
+            id="confirmModal"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="modalTitle"
+            hidden
+        >
+            <div class="modal__backdrop"></div>
+
+            <div class="modal__content">
+                <div class="modal__icon">
+                    <i class="fa-solid fa-triangle-exclamation"></i>
+                </div>
+
+                <h2 id="modalTitle">RESTART MISSION?</h2>
+
+                <p id="modalDescription">
+                    Your current progress will be lost. Are you sure you want to
+                    start again?
+                </p>
+
+                <div class="modal__actions">
+                    <button class="nav-button" id="cancelModal" type="button">
+                        CANCEL
+                    </button>
+
+                    <button
+                        class="submit-button"
+                        id="confirmModalButton"
+                        type="button"
+                    >
+                        RESTART
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- =========================================
+            JAVASCRIPT
+        ========================================== -->
+
+        <script type="module" src="./assets/js/main.js"></script>
+    </body>
 </html>
